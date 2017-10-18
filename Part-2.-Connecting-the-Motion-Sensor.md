@@ -27,4 +27,4 @@ I connected my sensor like so to GPIO 23:
 
 Now on to actually communicating with our sensor!
 
-[<< Part 1: Setting up the Pi Zero W](Part-1.-Setting-Up-the-Pi-Zero-W) - [Part 3: Creating Your Dashboard >>](Part-3.-Creating-Your-Dashboard)
+[<< Part 1: Setting up the Pi Zero W](Part-1.-Setting-Up-the-Pi-Zero-W) - [Part 3: Connecting the LED >>](Part-3.-Connecting-the-LED)
