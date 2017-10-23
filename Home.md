@@ -2,7 +2,7 @@
 
 Looking for a quick Halloween project that's useful in more ways than one? Want to put that Pi Zero W to good use? Feel like using data to determine how much candy you need for next year?
 
-Get ready to build the Pumpkin Pi Trick-or-Treat Tracker! Starting from absolute scratch, this project shouldn't take you more than an afternoon to put together - just in time for Halloween!
+Get ready to build the Pumpkin Pi Trick-or-Treat Tracker! Doubling as decoration _and_ a people tracker, this Pi-in-a-Pumpkin changes color and streams when motion is detected. Starting from absolute scratch, this project shouldn't take you more than an afternoon to put together - just in time for Halloween!
 
 You will need:
 * Pi Zero W
