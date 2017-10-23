@@ -9,4 +9,6 @@ Enjoy!
 <img width="50%" src="https://user-images.githubusercontent.com/10930201/31904540-2ecb2242-b7f1-11e7-8985-f4ef9f60a2fb.gif">
 </p>
 
+
 [Part 1: Setting up the Pi Zero W >>](Part-1.-Setting-Up-the-Pi-Zero-W)
+
