@@ -40,4 +40,4 @@ I just cut a hole in the bottom big enough to fit my portable battery and a hole
 
 Electrical tape is my best friend.
 
-[<< Your Personal Dashboard](Part-4.-Your-Personal-Dashboard)
+[<< Part 4: Your Personal Dashboard](Part-4.-Your-Personal-Dashboard)
