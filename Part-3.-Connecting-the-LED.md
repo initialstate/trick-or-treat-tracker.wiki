@@ -1,7 +1,7 @@
+![trick or treat tracker real](https://user-images.githubusercontent.com/10930201/31898727-5f7f4204-b7df-11e7-8b32-69ee799da41f.JPG)
+
 # Connect the LED
-<p>
-<img width="30%" align="right" src="https://user-images.githubusercontent.com/10930201/31790395-ed7dc484-b4da-11e7-88bb-3b05e3ecdd64.JPG">
-</p>
+
 Now that we've got the motion sensor hooked up, it's time to add an LED! _Make sure that your Pi is still powered down._ I used an RGB LED from a Canakit (very similar to [this one](https://www.sparkfun.com/products/9264), which is basically a Red, Blue, and Green LED all in one.
 
 
