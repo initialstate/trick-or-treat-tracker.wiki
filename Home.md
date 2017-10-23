@@ -12,6 +12,7 @@ You will need:
 * [220 ohm Resistors (3)](https://www.amazon.com/Projects-Resistors-Watt-Choose-Quantity/dp/B071VJNRW9)
 * Tie Lines ([F/F](https://www.adafruit.com/product/1951), [M/F](https://www.adafruit.com/product/1953), [M/M](https://www.adafruit.com/product/1956))
 * [Portable Battery](https://www.amazon.com/Innogie-PPM900-6600mah-Smartphones-Tablets/dp/B00WU4NQT6/)
+* Fake Pumpkin
 
 Enjoy!
 <p align="center">
