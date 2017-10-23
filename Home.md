@@ -5,6 +5,8 @@ Looking for a quick Halloween project that's useful in more ways than one? Want 
 Get ready to build the Pumpkin Pi Trick-or-Treat Tracker! Starting from absolute scratch, this project shouldn't take you more than an afternoon to put together.
 
 Enjoy!
-
+<p align="center">
+<img width="50%" src="https://user-images.githubusercontent.com/10930201/31904540-2ecb2242-b7f1-11e7-8985-f4ef9f60a2fb.gif">
+</p>
 
 [Part 1: Setting up the Pi Zero W >>](Part-1.-Setting-Up-the-Pi-Zero-W)
