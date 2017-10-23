@@ -22,6 +22,10 @@ Here is the reference pinout that I showed you in the previous step. We will be 
 
 ![trick or treat tracker led circuit](https://user-images.githubusercontent.com/10930201/31897465-180609ce-b7dc-11e7-84e0-2f0fe9877eed.png)
 
+Your final circuit should look like this:
+
+![trick or treat tracker circuit](https://user-images.githubusercontent.com/10930201/31906087-c814c350-b7f5-11e7-94ea-4185a079b47a.png)
+
 On to setting up our dashboard and getting started! 
 
 [<< Part 2: Connecting the Motion Sensor](Part-2.-Connecting-the-Motion-Sensor) - [Part 4: Creating Your Dashboard >>](Part-4.-Creating-Your-Dashboard)
