@@ -36,4 +36,6 @@ Carving a fake pumpkin to fit your project in is easy as...PUMPKIN PI.
 
 I just cut a hole in the bottom big enough to fit my portable battery and a hole in the side that my motion sensor could peak out from!
 
-Electrical tape was my best friend.
+Electrical tape is my best friend.
+
+[<< Your Personal Dashboard](Part-4.-Your-Personal-Dashboard)
