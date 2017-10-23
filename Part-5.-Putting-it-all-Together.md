@@ -24,6 +24,8 @@ Save the file and reboot your Pi for it to take effect!
 
 If your pumpkin is going to be sitting too far from an outlet to be plugged in, portable batteries work great! I recommend this one: https://www.amazon.com/Innogie-PPM900-6600mah-Smartphones-Tablets/dp/B00WU4NQT6/
 
+**Make sure the Pi can still reach your houses WiFi!**
+
 # Presentation is Everything
 
 <p align="center">
