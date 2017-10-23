@@ -2,7 +2,7 @@
 
 Looking for a quick Halloween project that's useful in more ways than one? Want to put that Pi Zero W to good use? Feel like using data to determine how much candy you need for next year?
 
-Get ready to build the Pumpkin Pi Trick-or-Treat Tracker! Starting from absolute scratch, this project shouldn't take you more than an afternoon to put together.
+Get ready to build the Pumpkin Pi Trick-or-Treat Tracker! Starting from absolute scratch, this project shouldn't take you more than an afternoon to put together - just in time for Halloween!
 
 Enjoy!
 <p align="center">
